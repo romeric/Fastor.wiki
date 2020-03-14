@@ -101,4 +101,4 @@ my 5D array
 [31, 32]
 ~~~
 
-As you can all Fastor tensors are **row major** like C-style arrays. Internally Fastor treats everything as row major contiguous. Other formats are supported and will be discussed in the later section.  
+As you can see all Fastor tensors are **row major** like C-style arrays. Internally Fastor treats everything as row major contiguous. Other layouts are supported and will be discussed in a later section.  
