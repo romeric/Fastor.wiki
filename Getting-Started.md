@@ -35,8 +35,8 @@ int main() {
   Tensor<double,3> my_vector = {1,2,3}; // this is a vector of 3 doubles with values {1,2,3}
   print("my vector",my_vector);
   Tensor<float,3,3> my_matrix = {{1,2,3},
-                              {4,5,6},
-                              {7,8,9}}; // this a 3x3 matrix of floats with values 1...9
+                                 {4,5,6},
+                                 {7,8,9}}; // this a 3x3 matrix of floats with values 1...9
   print("my_matrix",my_matrix);
 
   Tensor<int,2,2,2,2,2> array_5d; // this a 5D array of ints with dimension 2x2x2x2x2
