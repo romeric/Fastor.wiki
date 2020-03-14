@@ -4,7 +4,7 @@ You can wrap C arrays as Fastor tensors and operate on them just like Fastor ten
 
 ~~~c++
 double c_array[4] = {1,2,3,4};
-Tensor<double,4> tn1(c_array);
+TensorMap<double,4> tn1(c_array);
 
 // You can now operate tn1. This will also modify c_array
 tn1 += 1;
