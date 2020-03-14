@@ -2,3 +2,4 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 
 1. [Getting started](https://github.com/romeric/Fastor/wiki/Getting-Started)
 2. [Tensor construction and initialisation](https://github.com/romeric/Fastor/wiki/Tensor-construction-and-initialisation)
+3. [Element access and indexing](https://github.com/romeric/Fastor/wiki/Element-access-and-indexing)
