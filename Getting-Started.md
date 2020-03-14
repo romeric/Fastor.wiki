@@ -6,7 +6,7 @@
 Fastor is a tensor algebra library written in C++11 and beyond. Tensors are primarily multi-dimensional arrays. These include scalars, vectors, matrices, cubes, 4D arrays and so on. Although there is more to it than that, for the time being you can treat Fastor tensors just like arrays (such as numpy arrays or MATLAB/Julia matrices)
  
 ## Installing Fastor
-Fastor is header only library and does not require any installation. Just download the source code and include the Fastor header in your C++ source code
+Fastor is a header-only library and does not require any installation. Just download the source code and include the Fastor header in your C++ source code
 
 ~~~c++
 #include<Fastor/Fastor.h> 
