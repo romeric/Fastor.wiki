@@ -7,6 +7,12 @@ The following element-wise binary arithmetic operators are available all as free
 #### *(Fastor::Expression, Fastor::Expression)
 #### /(Fastor::Expression, Fastor::Expression)
 
+For example element-wise multiplication of two tensors can be achieved as 
+~~~c++
+Tensor<double,2,3> a,b,c;
+c = a*b;
+~~~ 
+
 ## Element wise binary comparison/boolean operations
 The following element-wise binary boolean operators are available all as free functions
 
