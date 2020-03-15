@@ -37,7 +37,7 @@ int main() {
   Tensor<float,3,3> my_matrix = {{1,2,3},
                                  {4,5,6},
                                  {7,8,9}}; // this a 3x3 matrix of floats with values 1...9
-  print("my_matrix",my_matrix);
+  print("my matrix",my_matrix);
 
   Tensor<int,2,2,2,2,2> array_5d; // this a 5D array of ints with dimension 2x2x2x2x2
   array_5d.iota(1); // fill the 5d_array with sequentially ascending numbers from 1 to 2x2x2x2x2=32
@@ -69,7 +69,7 @@ my vector
 [2]
 [3]
 
-my_matrix
+my matrix
 [1, 2, 3]
 [4, 5, 6]
 [7, 8, 9]
