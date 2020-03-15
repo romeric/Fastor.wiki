@@ -5,3 +5,4 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 3. [Element access and indexing](https://github.com/romeric/Fastor/wiki/Element-access-and-indexing)
 4. [Interfacing with C arrays and other external data](https://github.com/romeric/Fastor/wiki/Interfacing-with-C-arrays-and-other-external-data)
 5. [Element wise unary operations](https://github.com/romeric/Fastor/wiki/Element-wise-unary-operations)
+6. [Element wise binary operations](https://github.com/romeric/Fastor/wiki/Element-wise-binary-operations)
