@@ -2,6 +2,7 @@
   - [Initializer list constructors](##Initializer-list-constructors)
   - [Constructing Tensors from a scalar](##Constructing-Tensors-from-a-scalar)
   - [Constructing Tensors from C arrays](##Constructing-Tensors-from-c-arrays)
+  - [Constructing from std::array/std::vector](##Constructing-from-std::array/std::vector)
   - [Initialiser methods](##Initialiser-methods)
 
 # Tensor Constructors
@@ -40,6 +41,16 @@ If you already have data stored in a C array or a pointer you can initialise you
 double c_array[4] = {1,2,3,4};
 Tensor<double,4> a(c_array); // construct a vector from c_array
 Tensor<double,2,2> a(c_array); // construct a matrix from c_array
+~~~
+
+## Constructing from std::array/std::vector
+You can also construct a tensor from a std::array or std::vector
+~~~c++
+double std::array<double,4> std_array = {1,2,3,4};
+Tensor<double,2,2> a(std_array); // construct a matrix from std::array
+
+double std::vector<double> std_vec = {1,2,3,4};
+Tensor<double,2,2> a(std_vec); // construct a matrix from std::vector
 ~~~
 
 Note that you don't have to give the size as the size and dimension of the tensor is encoded in the type of the tensor 
