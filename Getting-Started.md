@@ -3,10 +3,10 @@
   - [Your first example in Fastor](##Your-first-example-in-Fastor)
 
 # Getting Started
-Fastor is a tensor algebra library written in C++11 and beyond. Tensors are primarily multi-dimensional arrays. These include scalars, vectors, matrices, cubes, 4D arrays and so on. Although there is more to it than that, for the time being you can treat Fastor tensors just like arrays (such as numpy arrays or MATLAB/Julia matrices)
+Fastor is a tensor algebra library written in C++11 and beyond. Tensors are primarily multi-dimensional arrays. These include scalars, vectors, matrices, cubes (as some refer to), 4D arrays and so on. Although there is more to it than that, for the time being you can treat Fastor's tensors just like arrays (such as numpy arrays or MATLAB/Julia matrices)
  
 ## Installing Fastor
-Fastor is a header-only library and does not require any installation. Just download the source code and include the Fastor header in your C++ source code
+Fastor is a header-only library and does not require any installation. Fastor also has no external dependencies and is pure C++ code so all you need is a C++ compiler such as GCC or clang. Just download the source code and include the Fastor header in your C++ source code
 
 ~~~c++
 #include<Fastor/Fastor.h> 
@@ -20,7 +20,7 @@ and add the Fastor folder to your include path
 
 
 ## Your first example in Fastor
-Create a C++ source file called `first_example.cpp` and the copy the following to it
+Create a C++ source file called `first_example.cpp` and then copy the following code in it
 
 ~~~c++
 #include <Fastor/Fastor.h>
