@@ -38,7 +38,7 @@ Eigen row-major tensor modified by Fastor (ea+2)
 15 16 17 18 19 20 21 22 23 24 25 26
 ~~~
 
-Note that `Fastor::TensorMap` just wraps around existing data and does not make any copies so changing the `fa` in this case changes `ea`. You can use `Fastor::TensorMap` exactly like `Fastor::Tensor`. It has almost all of the functionality of a `Fastor::Tensor`.
+Note that `Fastor::TensorMap` just wraps around existing data and does not make any copies so changing `fa` in this case changes `ea`. You can use `Fastor::TensorMap` exactly like `Fastor::Tensor`. It has almost all of the functionality of a `Fastor::Tensor`.
 
 2. If you are Eigen matrices/tensors are in column-major layout (Eigen's default), you have to construct a Fastor `Tensor` by specifying the layout to the constructor of the Tensor, for instance with Eigen matrices say
 
