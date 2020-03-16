@@ -1,6 +1,6 @@
 ## Element access
 
-Tensors element can be accessed individually using `operotor()`. Note that while indexing tensors, indices start from zero.
+Tensor elements can be accessed individually using `operator()`. Note that, while indexing tensors indices start from zero.
 
 ~~~c++
 Tensor<float,3> vec = {3.5,6.7,8.2}; 
