@@ -17,6 +17,7 @@ c = a*b;
 The following element-wise binary boolean operators are available all as free functions
 
 #### ==(Fastor::Expression, Fastor::Expression)
+#### !=(Fastor::Expression, Fastor::Expression)
 #### >(Fastor::Expression, Fastor::Expression)
 #### <(Fastor::Expression, Fastor::Expression)
 #### >=(Fastor::Expression, Fastor::Expression)
