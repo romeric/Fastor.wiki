@@ -6,5 +6,5 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 4. [Interfacing with C arrays and other external data](https://github.com/romeric/Fastor/wiki/Interfacing-with-C-arrays-and-other-external-data)
 5. [Element wise unary operations](https://github.com/romeric/Fastor/wiki/Element-wise-unary-operations)
 6. [Element wise binary operations](https://github.com/romeric/Fastor/wiki/Element-wise-binary-operations)
-7. [Tensor Views (sub tensors): Slicing and broadcasting tensors](https://github.com/romeric/Fastor/wiki/Tensor-Views-(sub-tensors):-Slicing-and-broadcasting-tensors)
+7. [Tensor Views (Sub-tensors): Slicing and broadcasting tensors](https://github.com/romeric/Fastor/wiki/Tensor-Views-(sub-tensors):-Slicing-and-broadcasting-tensors)
 8. [LIBXSMM backend](https://github.com/romeric/Fastor/wiki/LIBXSMM-backend)
