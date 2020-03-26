@@ -29,7 +29,7 @@ B += 2; // does not changes A
 
 Now `B` is a separate tensor. 
 
-You can mix index slicing with sequence slicing as well. 
+You can mix index slicing with sequence slicing as well. For intance, see below on taking rows. 
 
 ### Taking rows and columns of matrices
 For instance to take the first **row** of a matrix (2D tensor) `A` you can do
@@ -91,6 +91,15 @@ A(0,0,all) = vec(all);
 A(0,0,all) = sin(vec(all)) + 2.5*B(1,0,all);
 ~~~
 
+In short, if you are familiar with NumPy or Matlab, here are the equivalence
+
+| NumPy                  | Matlab                  | Fastor             |
+|:----------------------:|:-----------------------:|:------------------:|
+| `A[7,3]`               | `A(8,4)`                | `A(7,3)`           |
+| `A[:,:]`               | `A(1:end,1:end)`        | `A(all,all)`       |
+| `A[0:6:2,0]`           | `A(1:2:6,1)`            | `A(seq(0,6,2),0)`  |
+| `A[0:2,3:5,2:4,2:5]`   | `A(1:2,4:5,3:4,3:5)`    | `A(seq(0,2),seq(3,5),seq(2,4),seq(2,5))`  |
+
 
 ## Fixed (static) views
 
@@ -115,3 +124,11 @@ or you can mix `fseq` and `seq` in a single view
 ~~~c++
 B(fseq<0,1>(),seq(0,2)) = 4.5;
 ~~~
+
+In short, if you are familiar with NumPy or Matlab, here are the equivalence
+
+| NumPy                  | Matlab                  | Fastor             |
+|:----------------------:|:-----------------------:|:------------------:|
+| `A[7,3]`               | `A(8,4)`                | `A(7,3)`           |
+| `A[:,:]`               | `A(1:end,1:end)`        | `A(all,all)`       |
+| `A[0:6:2,0]`           | `A(1:2:6,1)`            | `A(fseq<0,6,2>(),fseq<0,1>())`  |
