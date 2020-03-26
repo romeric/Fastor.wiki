@@ -2,8 +2,8 @@
 
 Fastor provides a convenient interface for slicing and viewing parts of a tensor without making any copies. All Pyhton/NumPy or Julia/Matlab style slicing is supported by Fastor.
 
-### Dynamic views
-Dynamic views are defined by sequence based iterator `seq` defined as `seq(first,last,step)`. For example to take the upper left `2x2` block of a `3x3` matrix (2D tensor) you can do
+## Dynamic views
+Dynamic views are defined by sequence based iterator `seq` defined as `seq(first,last,step)` where `step` is optional and defaults to `1`. For example to take the upper left `2x2` block of a `3x3` matrix (2D tensor) you can do
 
 ~~~c++
 Tensor<double,3,3> A;
@@ -88,5 +88,30 @@ Tensor views act the same as tensors. You can operate on them, modify them and a
 A(0,0,all) = vec(all);
 
 // operate on views
-A(0,0,all) = sin(vec(all)) + 2.5*B(1,0,all)
+A(0,0,all) = sin(vec(all)) + 2.5*B(1,0,all);
+~~~
+
+
+## Fixed (static) views
+
+If you know the ranges of your views already you can create a static view using `fseq<first,last,step>` instead of `seq(first,last,step)` where `fseq` stands for a fixed sequence where `step` parameter is optional and defaults to `1`. Using fixed views often result in better performance. For example, to take the upper left `2x2` block of a `3x3` matrix (2D tensor) you can do
+
+~~~c++
+Tensor<double,3,3> A;
+
+// Take the upper left 2x2 of 3x3 tensor starting from row 0 and column 0
+auto B = A(fseq<0,2>(),fseq<0,2>());
+~~~
+
+`fseq` based views behave exactly like `seq` and of course you can mix them together in a single expression (notice that using `all` with other fixed sequences results in a static view)
+
+~~~c++
+// Assign first row of B to A. The view on A is dynamic, the view on B is static
+A(0,seq(0,last)) = B(fseq<0,1>,all);
+~~~
+
+or you can mix `fseq` and `seq` in a single view
+
+~~~c++
+B(fseq<0,1>(),seq(0,2)) = 4.5;
 ~~~
