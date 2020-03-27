@@ -78,3 +78,10 @@ Tensor<double,M,M> A;
 Tensor<double,M> b;
 Tensor<double,M> x = solve(A,b);
 ~~~
+
+### Inverse
+Compute the inverse of a 2D tensor
+~~~c++
+Tensor<double,M,M> A;
+Tensor<double,M,M> B = inverse(A);
+~~~
