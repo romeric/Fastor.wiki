@@ -26,7 +26,7 @@ Tensor<double,N> c = matmul(a,B);
 ### Norm
 Works for any order tensors 
 ~~~c++
-Tensor<double,M,N> B;
+Tensor<double,M,N> A;
 double value = norm(A);
 ~~~
 
@@ -48,26 +48,26 @@ Tensor<double,K,M,N,P> C = outer(A,B);
 ### Determinant
 Works for any order tensors. 
 ~~~c++
-Tensor<double,M,M> B;
+Tensor<double,M,M> A;
 double value = determinant(A);
 ~~~
 For higher order tensors it will return the determinant of matrices of the last two dimensions for instance
 ~~~c++
-Tensor<double,K,M,M> B;
+Tensor<double,K,M,M> A;
 Tensor<double,K> values = determinant(A);
 ~~~
 
 ### Transpose
 Works for 1D and 2D tensors only
 ~~~c++
-Tensor<double,M,N> B;
-Tensor<double,N,M> C = transpose(A);
+Tensor<double,M,N> A;
+Tensor<double,N,M> B = transpose(A);
 ~~~
 
 ### Trace
 Works for 2D tensors only
 ~~~c++
-Tensor<double,M,M> B;
+Tensor<double,M,M> A;
 double value = trace(A);
 ~~~
 
