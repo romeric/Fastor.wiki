@@ -65,14 +65,14 @@ Tensor<double,N,M> B = transpose(A);
 ~~~
 
 ### Trace
-Works for 2D tensors only
+Compute the trace of a 2D tensor
 ~~~c++
 Tensor<double,M,M> A;
 double value = trace(A);
 ~~~
 
 ### Solve
-Solving a linear system of equations
+Solve a linear system of equations
 ~~~c++
 Tensor<double,M,M> A;
 Tensor<double,M> b;
