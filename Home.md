@@ -7,5 +7,5 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 5. [Element wise unary operations](https://github.com/romeric/Fastor/wiki/Element-wise-unary-operations)
 6. [Element wise binary operations](https://github.com/romeric/Fastor/wiki/Element-wise-binary-operations)
 7. [Tensor Views (Sub-tensors): Slicing and broadcasting tensors](https://github.com/romeric/Fastor/wiki/Tensor-Views-(sub-tensors):-Slicing-and-broadcasting-tensors)
-8. [Linear algebra functions](https://github.com/romeric/Fastor/wiki/Linear-algebra-module)
+8. [Linear algebra functions](https://github.com/romeric/Fastor/wiki/Linear-algebra-functions)
 8. [Using the LIBXSMM backend](https://github.com/romeric/Fastor/wiki/Using-the-LIBXSMM-backend)
