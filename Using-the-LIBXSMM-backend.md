@@ -2,7 +2,7 @@
 
 Fastor is a stand-alone library and does not depend on any external BLAS for it's linear algebra routines. However, given that Fastor's primary focus is on speeding up operations on small tensors, it also provides switching backeneds to [libxsmm](https://github.com/hfp/libxsmm) for small matrix-matrix and matrix-vector multiplications if need be.
 
-To activate libxsmm backend, you need to first download and build libxsmm as static or dynamic shared library and then compile your Fastor's code by issuing `-DFASTOR_USE_LIBXSMM` flag to the compiler. Then you need to link to libxsmm as `-L/path/to/libxsmm/lib/ -lxsmm -lblas -ldl`. Fastor will automatically switch to libxsmm for all `matmul` routines.
+To activate libxsmm backend, you need to first download and build libxsmm as a static or dynamic shared library and then compile your Fastor's code by issuing `-DFASTOR_USE_LIBXSMM` flag to the compiler. You then need to link to libxsmm as `-L/path/to/libxsmm/lib/ -lxsmm -lblas -ldl`. Fastor will automatically switch to libxsmm for all `matmul` routines.
 
 The switch can also be configured based on the matrix size using compiler flags `FASTOR_BLAS_SWITCH_MATRIX_SIZE`. The default value is 16 for square matrices, that is matrix multiplications with `M=N=K>16` will be dispatched to BLAS if one is available. But might be best experimenting with this value on your own architecture. The default value for non-square matrices is `cbrt(M*K*N)>16`.
 
