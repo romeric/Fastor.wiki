@@ -9,3 +9,4 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 7. [Tensor Views (Sub-tensors): Slicing and broadcasting tensors](https://github.com/romeric/Fastor/wiki/7.-Tensor-Views-(Sub-tensors):-Slicing-and-broadcasting-Fastor-tensors)
 8. [Linear algebra functions](https://github.com/romeric/Fastor/wiki/8.-Linear-algebra-functions)
 9. [Using the LIBXSMM backend](https://github.com/romeric/Fastor/wiki/9.-Using-the-LIBXSMM-backend)
+10. [Benchmarks](https://github.com/romeric/Fastor/wiki/10.-Benchmarks)
