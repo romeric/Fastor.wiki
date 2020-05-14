@@ -28,6 +28,18 @@ The following benchmarks are run on static row-major matrices on `Intel i5-8259U
   <img src="imgs/benchmark_results_double.png" width=90%>
 </p>
 
+#### Matrix-matrix multiplication (complex single precision)
+
+<p align="left">
+  <img src="imgs/benchmark_results_complex_single.png" width=90%>
+</p>
+
+#### Matrix-matrix multiplication (complex double precision)
+
+<p align="left">
+  <img src="imgs/benchmark_results_complex_double.png" width=90%>
+</p>
+
 ### Matrix-matrix multiplication [Intel(R) Xeon(R) CPU E3-1240 v6 @ 3.70GHz Linux]
 The following benchmarks are run on `Intel(R) Xeon(R) CPU E3-1240 v6 @ 3.70GHz` desktop running Ubuntu 18.04. Using GCC9.2 with `-O3 -DNDEBUG -mavx2 -mfma`
 
