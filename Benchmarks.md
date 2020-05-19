@@ -82,7 +82,7 @@ Just like Intel MKL's BLAS performance for large matrices, Intel's MKL JIT intro
   <img src="imgs/mkl_jit_benchmark_results_double_31_cloud.png" width=99%>
 </p>
 
-As can be observed Fastor's performance is on par with Intel's MKL JIT API. The figure also pinpoint the importance of padding in case of Blaze whose performance with padding ranges anywhere between the same speed to being over 2X slower in some cases while in general being about 50% slower perhaps due to the overhead of zeroing out the padded elements and in general doing a bit more work. Blaze without padding falls back to scalar code for computing the remainders and hence it is not equally performant. Also observe that the MKL JIT direct call using `MKL_DIRECT_CALL_SEQ_JIT` is not as equally performant as it has a bit of the JIT overhead associated. The decline in the JIT overhead can be seen clearly as matrix sizes get bigger.   
+As can be observed Fastor's performance is on par with Intel's MKL JIT API. The figures also pinpoint the importance of padding in case of Blaze whose performance with padding ranges anywhere between the same speed to being over 2X slower in some cases while in general being about 50% slower, perhaps due to the overhead of zeroing out the padded elements and in general doing a bit more work. Blaze without padding falls back to scalar code for computing the remainders and hence it is not equally performant. Also observe that the MKL JIT direct call using `MKL_DIRECT_CALL_SEQ_JIT` is not as equally performant as it has a bit of the JIT overhead associated. The decline in the JIT overhead can be seen clearly as matrix sizes get bigger.   
 
 
 ## Small matrix transposition benchmarks
