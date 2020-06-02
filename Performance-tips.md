@@ -65,7 +65,7 @@ Tensor<double,3,2> b;
 // map/pomote b to a third order tensor first - this does not copy b
 TensorMap<double,3,2,1> bmap(b); 
 
-// Now, a to bmap instead - this will also change b
+// Now, assign a to bmap instead - this will also change b
 bmap(all,1,0) = a(all,2,0);
 ~~~ 
 
