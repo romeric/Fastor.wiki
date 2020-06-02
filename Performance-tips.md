@@ -35,7 +35,7 @@ MSVC
 ~~~
 
 #### Avoid passing by value
-Avoid passing Fastor tensors by value to functions as this will make unnecessary and expensive copies. So if your looks like this
+Avoid passing Fastor tensors by value to functions as this will make unnecessary and expensive copies. Instead always pass by reference. So if your looks like this
 
 ~~~c++
 void foo(Tensor<T,M,N> a) { .... }
