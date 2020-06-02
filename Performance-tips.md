@@ -29,6 +29,11 @@ Intel
 -inline-forceinline 
 ~~~
 
+MSVC
+~~~shell
+/Ob2
+~~~
+
 #### Avoid assigning tensors of different order
 This is not a major performance bottleneck but rather a *gotcha*. While working with views, you should try to avoid assigning tensors of different order as much as possible, for instance
 ~~~c++
