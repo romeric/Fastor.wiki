@@ -1,6 +1,6 @@
 ### Pitfalls & Gotchas
 
-Given that Fastor is an expression template math library there are certain idioms and rules you have to follow while writing your code that uses Fastor. In particular
+Given that Fastor is an expression template math library there are certain idioms and rules you have to follow while writing code that uses Fastor. In particular
 
 #### The use of auto keyword
 C++11 and more specifically C++14 allows the use `auto` return keyword in functions. Consider
