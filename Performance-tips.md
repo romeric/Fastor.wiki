@@ -5,7 +5,7 @@ Here are a few tips to keep in mind while writing code that uses Fastor
 #### Use NDEBUG to compile your code
 Fastor uses a lot sanity checks under the hood to verify the validity and consistency of expressions when they are being assigned from one to other, specifically under debug mode. The use of the compiler flag `-DNDEBUG` or `/D:NDEBUG` is highly recommended if you want fast code. This flag is activated by default under release mode by most compilers
 
-#### Controlling compiler's inling
+#### Control compiler's inlining heuristics
 If your code features complex Fastor expressions it is beneficial to force the compiler to aggressively inline your functions by using the following compilers flag 
 
 GCC
