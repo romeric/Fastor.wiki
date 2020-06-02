@@ -18,7 +18,7 @@ While there seems nothing incorrect in this function, you have to keep in mind t
 Tensor<double,3,3> c = add();
 ~~~
 
-To fix this you can either change the return type of the tensor from `auto` to tensor
+To fix this you can either change the return type of the function from `auto` to an appropriate tensor
 
 ~~~c++
 Tensor<double,3,3> add() {
@@ -27,7 +27,7 @@ Tensor<double,3,3> add() {
 }
 ~~~ 
 
-or if you must use the keyword `auto` then call the `evaluate` function on the expression
+or if you must use the keyword `auto` then you can call the `evaluate` function on the expression on return
 
 ~~~c++
 auto add() {
