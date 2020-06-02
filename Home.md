@@ -11,5 +11,9 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 9. [Using the LIBXSMM/MKL JIT backend](https://github.com/romeric/Fastor/wiki/9.-Using-the-LIBXSMM-MKL-JIT-backend)
 10. [Tensor contraction (einsum, permutation, ...)](https://github.com/romeric/Fastor/wiki/10.-Tensor-contraction-(einsum,-permutation,-...))
 11. [Numeric functions](https://github.com/romeric/Fastor/wiki/11.-Numeric-functions)
-12. [Pitfalls & Gotchas](https://github.com/romeric/Fastor/wiki/Pitfalls-&-Gotchas)
-13. [Benchmarks](https://github.com/romeric/Fastor/wiki/Benchmarks)
+
+[Performance tips](https://github.com/romeric/Fastor/wiki/Performance-tips)
+
+[Pitfalls & Gotchas](https://github.com/romeric/Fastor/wiki/Pitfalls-&-Gotchas)
+
+[Benchmarks](https://github.com/romeric/Fastor/wiki/Benchmarks)
