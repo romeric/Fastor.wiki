@@ -34,6 +34,19 @@ MSVC
 /Ob2
 ~~~
 
+#### Avoid passing by value
+Avoid passing Fastor tensors by value to functions as this will make unnecessary and expensive copies. So if your looks like this
+
+~~~c++
+void foo(Tensor<T,M,N> a) { .... }
+~~~ 
+
+you should change it to 
+
+~~~c++
+void foo(const Tensor<T,M,N> &a) { .... }
+~~~ 
+
 #### Avoid assigning tensors of different order
 This is not a major performance bottleneck but rather a *gotcha*. While working with views, you should try to avoid assigning tensors of different order as much as possible, for instance
 ~~~c++
