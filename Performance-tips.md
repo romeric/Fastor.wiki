@@ -3,7 +3,7 @@
 Here are a few tips to keep in mind while writing code that uses Fastor
 
 #### Turn on compiler optimisation
-For fast code you need to ensure you first turn on compiler optimisation using the `-O2`/`-O3` (`-O3` in particular) compiler flag or `/Ob2` under Visual Studio.
+For fast code you need to ensure you first turn on compiler optimisation using the `-O2`/`-O3` (`-O3` in particular) compiler flag or `/O2` under Visual Studio.
 
 #### Use NDEBUG to compile your code
 Fastor uses a lot sanity checks under the hood to verify the validity and consistency of expressions when they are being assigned from one to other, specifically under debug mode. The use of the compiler flag `-DNDEBUG` or `/D:NDEBUG` is highly recommended if you want fast code. This flag is activated by default under release mode by most compilers
