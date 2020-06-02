@@ -65,8 +65,8 @@ Tensor<double,3,2> b;
 // map/pomote b to a third order tensor first - this does not copy b
 TensorMap<double,3,2,1> bmap(b); 
 
-// Now, assign part of a third order tensor to a third order tensor
+// Now, a to bmap instead - this will also change b
 bmap(all,1,0) = a(all,2,0);
 ~~~ 
 
-In this case Fastor knows that both the left and the right hand sides are the same order and skips unnecessary offset computations 
+In this case Fastor knows that both the left and the right hand sides are the same order and skips unnecessary offset computations. 
