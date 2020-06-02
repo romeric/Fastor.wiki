@@ -14,6 +14,6 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 
 [Performance tips](https://github.com/romeric/Fastor/wiki/Performance-tips)
 
-[Pitfalls & Gotchas](https://github.com/romeric/Fastor/wiki/Pitfalls-&-Gotchas)
+[Pitfalls & gotchas](https://github.com/romeric/Fastor/wiki/Pitfalls-&-gotchas)
 
 [Benchmarks](https://github.com/romeric/Fastor/wiki/Benchmarks)
