@@ -48,7 +48,7 @@ void foo(const Tensor<T,M,N> &a) { .... }
 ~~~ 
 
 #### Avoid assigning tensors of different order
-This is not a major performance bottleneck but rather a *gotcha*. While working with views, you should try to avoid assigning tensors of different, for instance
+This is not a performance bottleneck but rather something to keep in mind if you want utmost performance. While working with views, you should try to avoid assigning tensors of different, for instance
 ~~~c++
 Tensor<double,3,4,5> a; 
 Tensor<double,3,2> b;
