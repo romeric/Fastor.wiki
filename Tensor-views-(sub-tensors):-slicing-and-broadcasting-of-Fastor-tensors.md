@@ -51,7 +51,7 @@ A(all,1); // take the second column of A
 ~~~
 
 ### Taking views of high order tensors
-You can use the same slicing style for getting parts of any *N*-dimensional tensor. For instance to extract the first matrix from a 3D tensor (cube) you can do
+You can use the same slicing mechanism for getting parts of any *N*-dimensional tensor. For instance to extract the first matrix from a 3D tensor (cube) you can do
 
 ~~~c++
 Tensor<double,3,4,5> A;
@@ -60,10 +60,10 @@ Tensor<double,3,4,5> A;
 auto B1 = A(0,all,all);
 
 // Extract the second 4x5 matrix 
-auto B2 = A(0,all,all);
+auto B2 = A(1,all,all);
 
 // Extract the third 4x5 matrix 
-auto B2 = A(0,all,all);
+auto B2 = A(2,all,all);
 ~~~
 
 You can also extract arbitrary slices from high order tensors
@@ -84,10 +84,28 @@ auto B = A(seq(0,2),seq(0,2,2),all);
 Tensor views act the same as tensors. You can operate on them, modify them and assign another view to them
 
 ~~~c++
-// assign a vector to all the columns of a 3D array
-A(0,0,all) = vec(all);
+Tensor<double,3> vec = {1,2,3};      // a vector
+Tensor<double,2,4,3> A(0);           // 3D tensor of all zeros 
 
-// operate on views
+// assign a vector to the first 2D matrix, first row and all the columns of a 3D array
+A(0,0,all) = vec(all);
+~~~
+will give you
+~~~
+[0,:,:]
+[1, 2, 3]
+[0, 0, 0]
+[0, 0, 0]
+[0, 0, 0]
+[1,:,:]
+[0, 0, 0]
+[0, 0, 0]
+[0, 0, 0]
+[0, 0, 0]
+~~~
+
+Here is an example of operating on views
+~~~c++
 A(0,0,all) = sin(vec(all)) + 2.5*B(1,0,all);
 ~~~
 
