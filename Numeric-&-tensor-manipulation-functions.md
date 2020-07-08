@@ -1,6 +1,6 @@
 ## Numeric functions
 
-The following functions from STL numeric and tensor manipulation functions are available. 
+The following numeric and tensor manipulation functions are available. 
 
 ### Sum [sum]
 Sum all elements of a tensor. Works for any order tensors 
