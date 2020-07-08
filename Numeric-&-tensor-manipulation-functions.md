@@ -49,5 +49,5 @@ auto b = flatten(A);
 Squeeze a tensor - remove dimensions of 1 from a tensor. Note that this squeezes in-place so changing the original tensor will change the squeezed tensor and vice versa
 ~~~c++
 Tensor<double,2,1,3,4,1> A;
-auto b = sqeeze(A); // will return Tensor<double,2,3,4>
+auto b = sqeeze(A); // will return TensorMap<double,2,3,4>
 ~~~
