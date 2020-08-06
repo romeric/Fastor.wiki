@@ -102,7 +102,7 @@ A.random(); B.random();
 auto C = einsum<Index<I,J,K>,Index<J,L,M,N>,OIndex<I,K,L,M,N>>(A,B);    
 
 // Order as I,L,K,N,M - resulting tensor [Tensor<double,2,5,5,4,2>]
-auto C = einsum<Index<I,J,K>,Index<J,L,M,N>,OIndex<I,M,K,N,M>>(A,B);    
+auto C = einsum<Index<I,J,K>,Index<J,L,M,N>,OIndex<I,L,K,N,M>>(A,B);    
 ~~~ 
 
 ### Tensor-network contraction [einsum]
