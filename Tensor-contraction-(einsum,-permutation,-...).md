@@ -256,4 +256,4 @@ If you are familiar with NumPy's `einsum` function, then you can use the followi
 Note that Fastor's `einsum` is not equivalent to NumPy's `einsum`, in particular 
 
 1. The indices in an `einsum` function cannot appear more than twice
-2. You cannot explicitly disable summing over an index in Fastor as mentioned above, but you can use `sum` and `diag` functions to ahieve the same results 
+2. You cannot explicitly disable summing over an index in Fastor as mentioned above, but you can use `sum` and `diag` functions to achieve the same thing 
