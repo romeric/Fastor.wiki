@@ -39,10 +39,10 @@ auto b = reshape<2,2,3>(A);
 ~~~
 
 ### Flatten [flatten]
-Flatten an existing tensor in to a 0D tensor. Note that this flattens in-place so changing the original tensor will change the flattened tensor and vice versa
+Flatten an existing multi-dimensional tensor in to a 1D tensor. Note that this flattens in-place so changing the original tensor will change the flattened tensor and vice versa
 ~~~c++
 Tensor<double,2,3,4> A;
-auto b = flatten(A);
+auto b = flatten(A); // will return TensorMap<double,24>
 ~~~
 
 ### Squeeze [squeeze]
