@@ -9,8 +9,9 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 7. [Tensor views (sub-tensors): slicing and broadcasting of Fastor tensors](https://github.com/romeric/Fastor/wiki/Tensor-views-(sub-tensors):-slicing-and-broadcasting-of-Fastor-tensors)
 8. [Linear algebra functions](https://github.com/romeric/Fastor/wiki/Linear-algebra-functions)
 9. [Using the LIBXSMM/MKL JIT backend](https://github.com/romeric/Fastor/wiki/Using-the-LIBXSMM-MKL-JIT-backend)
-10. [Tensor contraction (einsum, permutation, ...)](https://github.com/romeric/Fastor/wiki/Tensor-contraction-(einsum,-permutation,-...))
-11. [Numeric & tensor manipulation functions](https://github.com/romeric/Fastor/wiki/Numeric-&-tensor-manipulation-functions)
+10. [Using the sleef backend for SIMD mathematical functions](https://github.com/romeric/Fastor/wiki/Using-the-sleef-backend-for-SIMD-mathematical-functions)
+11. [Tensor contraction (einsum, permutation, ...)](https://github.com/romeric/Fastor/wiki/Tensor-contraction-(einsum,-permutation,-...))
+12. [Numeric & tensor manipulation functions](https://github.com/romeric/Fastor/wiki/Numeric-&-tensor-manipulation-functions)
 
 [Performance tips](https://github.com/romeric/Fastor/wiki/Performance-tips)
 
