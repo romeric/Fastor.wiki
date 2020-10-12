@@ -12,6 +12,7 @@ Welcome to the Fastor wiki. Please explore the following pages for the documenta
 10. [Using the sleef backend for SIMD mathematical functions](https://github.com/romeric/Fastor/wiki/Using-the-sleef-backend-for-SIMD-mathematical-functions)
 11. [Tensor contraction (einsum, permutation, ...)](https://github.com/romeric/Fastor/wiki/Tensor-contraction-(einsum,-permutation,-...))
 12. [Numeric & tensor manipulation functions](https://github.com/romeric/Fastor/wiki/Numeric-&-tensor-manipulation-functions)
+13. [Enabling or disabling runtime assertions](https://github.com/romeric/Fastor/wiki/Enabling-or-disabling-runtime-assertions)
 
 [Performance tips](https://github.com/romeric/Fastor/wiki/Performance-tips)
 
