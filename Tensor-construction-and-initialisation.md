@@ -8,7 +8,7 @@
 # Tensor Constructors
 
 ## Initializer list constructors
-There are many way to construct Fastor tensors. The easiest way is using initializer lists or braces
+There are many ways to construct Fastor tensors. The easiest way is using initializer lists or braces
 
 ~~~c++
 Tensor<double,2,3> mat = {{1,2,3},
